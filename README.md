@@ -1,6 +1,6 @@
 # Norman Richards
 
-A mobile-first reading edition of Norman Richards’s memoir. The text comes from `Norman_Richards.md`. The cover is `Norman_richards_cover.jpeg`.
+A friendly, mobile-first website for Norman Richards’s memoir. The text comes from `Norman_Richards.md`. The cover is `Norman_richards_cover.jpeg`.
 
 The scanned pages in `Capture/` stay on this Mac. They are not part of the site.
 
@@ -13,7 +13,7 @@ npm start
 
 Then open http://127.0.0.1:4173
 
-`npm run build` writes the finished site to `dist/`. On a phone, the cover fills the screen, Read opens the memoir, and you move between the 47 sections with Previous, Next, or a sideways swipe. Contents lists every section. The phone remembers the last section you opened.
+`npm run build` writes the finished site to `dist/`. On a phone, the site opens on the cover, and Start reading goes into the memoir. On a wider screen, the cover sits beside a short welcome. Each of the 47 pages scrolls like a normal web page. Previous, Next, or a sideways swipe moves between them. Contents lists every page. The phone remembers the last page you opened.
 
 ## Project
 

@@ -3,11 +3,9 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="theme-color" content="#111111" />
+    <meta name="theme-color" content="#f6f1e8" />
     <meta name="robots" content="noindex" />
-    <meta name="apple-mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-status-bar-style" content="black" />
-    <meta name="description" content="The story of Norman Richards, a memoir." />
+    <meta name="description" content="Norman Richards’s own story, in his own words. A family memoir." />
     <title>Norman Richards</title>
     <link rel="manifest" href="manifest.webmanifest" />
     <link rel="icon" href="cover.jpeg" />
@@ -15,43 +13,66 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <div id="cover" class="screen">
-      <img src="cover.jpeg" alt="Norman Richards. The story of Norman Richards. Music, work, and the end of an era." />
-      <div class="cover-actions">
-        <button id="read" class="button button-primary" type="button">Read</button>
-        <button id="continue" class="button button-quiet" type="button" hidden>Continue</button>
-      </div>
-    </div>
-
-    <div id="reader" class="screen" hidden>
-      <header class="bar">
-        <button id="to-cover" class="icon-button" type="button" aria-label="Back to the cover">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9a3 3 0 0 1 3 3v13H8a2 2 0 0 0-2 2V4z"/><path d="M6 4a2 2 0 0 0-2 2v15"/></svg>
-        </button>
-        <h1 id="chapter-title">Norman Richards</h1>
-        <button id="open-contents" class="icon-button" type="button" aria-label="Contents" aria-expanded="false" aria-controls="contents">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M5 12h14M5 17h10"/></svg>
-        </button>
-        <div class="progress" aria-hidden="true"><span id="progress"></span></div>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="site">
+      <header class="site-header">
+        <a class="brand" href="#/">Norman Richards</a>
+        <nav class="site-nav" aria-label="Site">
+          <a id="nav-contents" href="#/contents">Contents</a>
+        </nav>
       </header>
 
-      <main id="chapter" tabindex="-1"></main>
+      <main id="main">
+        <section id="home">
+          <div class="welcome">
+            <p class="eyebrow">A family memoir</p>
+            <h1>The story of Norman Richards</h1>
+            <p class="lede">This is Norman’s own story, in his own words. It begins with his family in York and carries on through the life he remembered.</p>
+            <p class="tagline">Music, work, and the end of an era.</p>
+            <div class="actions">
+              <a id="start" class="button button-primary" href="#/read/opening-page">Start reading</a>
+              <a id="continue" class="button button-secondary" href="#/read/opening-page" hidden>Continue</a>
+            </div>
+          </div>
+          <figure class="cover-frame">
+            <img src="cover.jpeg" alt="Cover. Norman Richards. The story of Norman Richards. Music, work, and the end of an era." />
+          </figure>
+        </section>
 
-      <footer class="pager">
-        <button id="prev" class="button button-quiet" type="button">Previous</button>
-        <p id="position">1 of 47</p>
-        <button id="next" class="button button-quiet" type="button">Next</button>
+        <article id="reader" hidden>
+          <div class="story">
+            <p id="position" class="kicker"></p>
+            <h1 id="chapter-title" tabindex="-1"></h1>
+            <div id="chapter"></div>
+          </div>
+          <nav class="pager" aria-label="Pages">
+            <a id="prev" class="button button-secondary" href="#/">Previous</a>
+            <a id="next" class="button button-primary" href="#/">Next page</a>
+          </nav>
+        </article>
+
+        <section id="contents" hidden>
+          <div class="sheet">
+            <h1>Contents</h1>
+            <p class="lede">Forty-seven pages, in the order Norman left them.</p>
+            <nav id="contents-list" aria-label="Pages of the memoir"></nav>
+            <p class="trail"><a href="#/about">About this text</a></p>
+          </div>
+        </section>
+
+        <section id="about" hidden>
+          <div class="story">
+            <p class="kicker">A note</p>
+            <h1>About this text</h1>
+            <div id="about-body"></div>
+            <p class="trail"><a href="#/contents">Back to contents</a></p>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>Kept as Norman typed it, including the spelling.</p>
       </footer>
-
-      <nav id="contents" hidden>
-        <div class="contents-head">
-          <h2>Contents</h2>
-          <button id="close-contents" class="icon-button" type="button" aria-label="Close contents">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
-          </button>
-        </div>
-        <div id="contents-list"></div>
-      </nav>
     </div>
 
     <script id="book-data" type="application/json"><!-- BOOK --></script>
