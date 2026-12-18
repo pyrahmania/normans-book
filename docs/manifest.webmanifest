@@ -1,0 +1,9 @@
+{
+  "name": "Norman Richards",
+  "short_name": "Norman Richards",
+  "description": "Norman Richards’s own story, in his own words.",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#f6f1e8",
+  "theme_color": "#f6f1e8"
+}

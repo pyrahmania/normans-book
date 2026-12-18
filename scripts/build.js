@@ -101,7 +101,12 @@ fs.writeFileSync(
   template.replace("<!-- BOOK -->", payload)
 );
 
+const docs = path.join(root, "docs");
+fs.rmSync(docs, { recursive: true, force: true });
+fs.cpSync(dist, docs, { recursive: true });
+fs.writeFileSync(path.join(docs, ".nojekyll"), "");
+
 const bytes = fs.statSync(path.join(dist, "index.html")).size;
 console.log(
-  "Built " + chapters.length + " chapters, " + bytes + " bytes, into dist/"
+  "Built " + chapters.length + " chapters, " + bytes + " bytes, into dist/ and docs/"
 );

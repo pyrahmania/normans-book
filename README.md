@@ -13,6 +13,8 @@ npm start
 
 Then open http://127.0.0.1:4173
 
+The same site is published for phones at https://pyrahmania.github.io/normans-book/
+
 `npm run build` writes the finished site to `dist/`. On a phone, the site opens on the cover, and Start reading goes into the memoir. On a wider screen, the cover sits beside a short welcome. Each of the 47 pages scrolls like a normal web page. Previous, Next, or a sideways swipe moves between them. Contents lists every page. The phone remembers the last page you opened.
 
 ## Project
